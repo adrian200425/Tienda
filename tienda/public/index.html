@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tienda Segura</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:12px;background:#f6f7f9;color:#222}
+.card{background:#fff;border-radius:10px;padding:12px;margin:8px 0;box-shadow:0 1px 3px #0002}
+input,select,button{padding:8px;margin:3px 0;border-radius:6px;border:1px solid #bbb;font-size:15px}
+button{background:#2457d6;color:#fff;border:0;cursor:pointer}
+#msg{color:#b00020;min-height:20px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style></head><body>
+<h1>🛒 Tienda Segura</h1><div id="msg"></div>
+<div id="auth" class="card">
+  <input id="nombre" placeholder="Nombre (solo registro)"><br>
+  <input id="email" type="email" placeholder="Email"><br>
+  <input id="password" type="password" placeholder="Contraseña (mín. 8)"><br>
+  <button id="bLogin">Entrar</button> <button id="bReg">Registrarme</button>
+</div>
+<div id="sesion" class="card" hidden><div class="row"><span id="quien"></span><button id="bSalir">Salir</button></div></div>
+<h2>Productos</h2><div id="productos"></div>
+<div id="carritoBox" hidden><h2>Carrito</h2><div id="carrito" class="card"></div><button id="bComprar">Comprar</button></div>
+<div id="pedidosBox" hidden><h2>Mis pedidos</h2><div id="pedidos"></div></div>
+<div id="adminBox" class="card" hidden><h3>Admin: nuevo producto</h3>
+  <input id="pn" placeholder="Nombre"><input id="pd" placeholder="Descripción">
+  <input id="pp" type="number" step="0.01" placeholder="Precio"><input id="ps" type="number" placeholder="Stock">
+  <select id="pc"><option value="1">Electrónica</option><option value="2">Ropa</option><option value="3">Hogar</option></select>
+  <button id="bAdd">Agregar</button></div>
+<script src="app.js"></script></body></html>
